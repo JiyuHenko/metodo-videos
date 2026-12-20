@@ -6,12 +6,11 @@ A oficina monta um roteiro e um prompt a partir de três campos. Funciona no nav
 
 ## Publicação no GitHub Pages
 
-1. Abra [Settings → Pages](https://github.com/JiyuHenko/metodo-videos/settings/pages).
-2. Em **Build and deployment**, selecione **Deploy from a branch**.
-3. Selecione a branch **main**, a pasta **/ (root)** e clique em **Save**.
-4. Acompanhe a publicação em [Actions](https://github.com/JiyuHenko/metodo-videos/actions). Quando terminar, abra [a oficina](https://jiyuhenko.github.io/metodo-videos/).
+O endereço principal da [oficina](https://metodopudim.com.br/) é `metodopudim.com.br`. A publicação usa a raiz da branch `main`. O arquivo `CNAME` contém o domínio principal, sem protocolo ou caminho.
 
-O site usa caminhos relativos e inclui `.nojekyll`. Não há domínio personalizado configurado. Consulte a [documentação do GitHub Pages](https://docs.github.com/pt/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) e os [limites de uso](https://docs.github.com/pt/pages/getting-started-with-github-pages/github-pages-limits).
+Confira o campo **Custom domain** em [Settings → Pages](https://github.com/JiyuHenko/metodo-videos/settings/pages). O domínio raiz usa os quatro registros A indicados na [documentação do GitHub Pages](https://docs.github.com/pt/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site). O CNAME de `www` aponta para `jiyuhenko.github.io`. Após a emissão do certificado, mantenha **Enforce HTTPS** ativo.
+
+O site usa caminhos relativos e inclui `.nojekyll`. Acompanhe as publicações em [Actions](https://github.com/JiyuHenko/metodo-videos/actions) e consulte os [limites de uso](https://docs.github.com/pt/pages/getting-started-with-github-pages/github-pages-limits).
 
 ## Edição
 
